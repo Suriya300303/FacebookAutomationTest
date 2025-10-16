@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="2" time="29.697386">
+    <testcase classname="To Create Facebook account" name="To create valid facebook account" time="24.703216">
+        <system-out><![CDATA[Given To launch the chrome application......................................passed
+When To give facebook site application......................................passed
+And To click the create account button......................................passed
+And To enter the firstname..................................................passed
+And To enter the lastname...................................................passed
+And To fill the phone number................................................passed
+And To fill the new password................................................passed
+Then Close all tabs.........................................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To login Facebook Application" name="To  login Valid user name and user password" time="4.99417">
+        <system-out><![CDATA[Given To Configure browser..................................................passed
+When To open facebook login page............................................passed
+And To pass valid username and valid userpassword...........................passed
+And to click login submit button............................................passed
+Then close page.............................................................passed
+]]></system-out>
+    </testcase>
+</testsuite>

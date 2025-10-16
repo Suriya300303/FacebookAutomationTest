@@ -1,0 +1,367 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 3515500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition1()"
+            }
+          },
+          {
+            "result": {
+              "duration": 19873205200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition2()"
+            }
+          },
+          {
+            "result": {
+              "duration": 1174100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition3()"
+            }
+          },
+          {
+            "result": {
+              "duration": 288300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition4()"
+            }
+          },
+          {
+            "result": {
+              "duration": 91700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition5()"
+            }
+          }
+        ],
+        "line": 4,
+        "name": "To create valid facebook account",
+        "description": "",
+        "id": "to-create-facebook-account;to-create-valid-facebook-account",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 905517400,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "To launch the chrome application",
+            "match": {
+              "location": "CreateAccount.to_launch_the_chrome_application()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 1944161800,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "To give facebook site application",
+            "match": {
+              "location": "CreateAccount.to_give_facebook_site_application()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1150518200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "To click the create account button",
+            "match": {
+              "location": "CreateAccount.to_click_the_create_account_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 239683700,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "To enter the firstname",
+            "match": {
+              "location": "CreateAccount.to_enter_the_firstname(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "Suriya",
+                  "Mohan",
+                  "samrt"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 126032200,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "To enter the lastname",
+            "match": {
+              "location": "CreateAccount.to_enter_the_lastname(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "Sarath",
+                  "Vinoth",
+                  "Thiru"
+                ]
+              },
+              {
+                "cells": [
+                  "Akash",
+                  "Durai",
+                  "Narender"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 129195400,
+              "status": "passed"
+            },
+            "line": 19,
+            "name": "To fill the phone number",
+            "match": {
+              "location": "CreateAccount.to_fill_the_phone_number(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "facebook",
+                  "5678976534"
+                ]
+              },
+              {
+                "cells": [
+                  "insta",
+                  "3456345678"
+                ]
+              },
+              {
+                "cells": [
+                  "whatsapp",
+                  "1234567890"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 107531600,
+              "status": "passed"
+            },
+            "line": 24,
+            "name": "To fill the new password",
+            "match": {
+              "location": "CreateAccount.to_fill_the_new_password(DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "data1",
+                  "data2",
+                  "data3766"
+                ]
+              },
+              {
+                "cells": [
+                  "asd",
+                  "0890",
+                  "gfd@ertyu"
+                ]
+              },
+              {
+                "cells": [
+                  "fgh",
+                  "8765",
+                  "suriya@211"
+                ]
+              }
+            ],
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 219967400,
+              "status": "passed"
+            },
+            "line": 29,
+            "name": "Close all tabs",
+            "match": {
+              "location": "CreateAccount.close_all_tabs()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@feature1"
+          }
+        ]
+      }
+    ],
+    "name": "To Create Facebook account",
+    "description": "",
+    "id": "to-create-facebook-account",
+    "keyword": "Feature",
+    "uri": "C:/Users/Suriya16/eclipse-workspace/Cucumber/src/test/resources/createaccount.feature",
+    "tags": [
+      {
+        "name": "@feature1",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 1,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 968923900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition2()"
+            }
+          },
+          {
+            "result": {
+              "duration": 177100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition3()"
+            }
+          },
+          {
+            "result": {
+              "duration": 35600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition4()"
+            }
+          },
+          {
+            "result": {
+              "duration": 70200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Condition5()"
+            }
+          }
+        ],
+        "line": 3,
+        "name": "To  login Valid user name and user password",
+        "description": "",
+        "id": "to-login-facebook-application;to--login-valid-user-name-and-user-password",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 1079203500,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "To Configure browser",
+            "match": {
+              "location": "Facebook.to_configure_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 2396388200,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "To open facebook login page",
+            "match": {
+              "location": "Facebook.to_open_facebook_login_page()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 251509700,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "To pass valid username and valid userpassword",
+            "match": {
+              "location": "Facebook.to_pass_valid_username_and_valid_userpassword()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 127048300,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "to click login submit button",
+            "match": {
+              "location": "Facebook.to_click_login_submit_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 169707000,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "close page",
+            "match": {
+              "location": "Facebook.close_page()"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "To login Facebook Application",
+    "description": "",
+    "id": "to-login-facebook-application",
+    "keyword": "Feature",
+    "uri": "C:/Users/Suriya16/eclipse-workspace/Cucumber/src/test/resources/facebook.feature",
+    "tags": []
+  }
+]
